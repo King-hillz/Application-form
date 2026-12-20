@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Internship Application Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
@@ -15,22 +19,22 @@
             <fieldset>
             <legend>Please fill in your correct details below:</legend>
               <label for="full-name">Full Name* (required)</label>
-              <input type="text" id="full-name" name="full-name" required placeholder="e.g. Chidi" class="name">
+              <input type="text" id="full-name" name="full-name" required placeholder="e.g. Chidi">
               <label for="email">Email*</label>
               <input type="email" id="email" name="email" required>
-              <label for="number">Phone number* (11 digits)</label>
-              <input type="tel" id="phone" name="phone" placeholder="081000000" minlength="11" maxlength="11" required>
+              <label for="phone">Phone number* (11 digits)</label>
+              <input type="tel" id="phone" name="phone" placeholder="08100000000" minlength="11" maxlength="11" required>
               </fieldset>
 
               <fieldset>
-                <label for="">Select Law Attended:</label>
+                <label for="lawschool">Select Law Attended:</label>
                 <select name="lawschool" id="lawschool" required>
                     <option value="abuja">Abuja law school(bwari)</option>
-                    <option value="abuja">Lagos law school(island)</option>
-                    <option value="abuja">Portharcourt law school</option>
-                    <option value="abuja">Baysela law school(Yenagoa)</option>
-                    <option value="abuja">Kano law school</option>
-                    <option value="abuja">Enugu law school</option>
+                    <option value="lagos">Lagos law school(island)</option>
+                    <option value="portharcourt">Portharcourt law school</option>
+                    <option value="baysela">Baysela law school(Yenagoa)</option>
+                    <option value="kano">Kano law school</option>
+                    <option value="enugu">Enugu law school</option>
                 </select>
                 <label for="year">Year called to the Bar</label>
                 <input type="number" placeholder="2024" id="year" name="year" min="1960" max="2026">
@@ -43,25 +47,26 @@
               </fieldset>
 
               <fieldset>
-                <legend>Areas of Interest(thick any):</legend>
-
-                <input type="checkbox" id="corporate" value="area_of_interest">
+                <legend>Areas of Interest(tick any):</legend>
+                 <div class="checkin">
+                <input type="checkbox" id="corporate" name="interest" value="area_of_interest">
                 <label for="corporate">Corporate Law</label>
 
-                <input type="checkbox" id="entertainment" value="area_of_interest">
+                <input type="checkbox" id="entertainment" name="interest" value="area_of_interest">
                 <label for="entertainment">Entertainment Law</label>
 
-                <input type="checkbox" id="litigation" value="area_of_interest">
+                <input type="checkbox" id="litigation" name="interest" value="area_of_interest">
                 <label for="litigation">Litigation</label>
 
-                <input type="checkbox" id="Property" value="area_of_interest">
+                <input type="checkbox" id="property" name="interest" value="area_of_interest">
                 <label for="property">Property Law</label>
-                 <label for="statement">Short statement(at least 50characters)</label>
-              <textarea name="statement" id="statement"></textarea>
+               </div>
+                <label for="statement">Short statement(at least 50characters)</label>
+              <textarea name="statement" id="statement" required minlength="50"></textarea>
               </fieldset>
-              <button type="submit">Submit Form</button>
-              <footer><p>&copy;; Hilary 2026. All rights reserved.</p></footer>
         </form>
+        <button type="submit">Submit Form</button>
+        <footer><p>&copy; Hilary 2026. All rights reserved.</p></footer>
     </div>
 </body>
 </html>

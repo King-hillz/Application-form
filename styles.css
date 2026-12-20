@@ -1,0 +1,118 @@
+body {
+    background-color:  #f8f1f3;
+    font-family: 'DM Sans', Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 60px auto;
+    box-sizing: border-box;
+    background-color:  #ffffff;
+}
+
+header {
+    background-color: #7a1f3d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+header h1 {
+    color: #ffffff;
+    font-size: 1.9rem;
+}
+
+header p {
+    color: #f0d9e0;
+    font-size: 0.95rem;
+}
+
+input, label {
+    display: block;
+    margin: 3px;
+    cursor: pointer;
+}
+
+fieldset {
+   border:  2px solid #e6d3d9;
+   border-radius: 10px;
+   padding: 16px;
+   margin: 10px;
+}
+
+legend {
+    color:  #7a1f3d;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid #b59aa3;
+    border-radius: 5px;
+    background-color: #fcf7f8;
+    font-size: 14px;
+    padding: 5px;
+}
+
+label {
+    font-size: 15px;
+    color: #1f2937;
+}
+
+select {
+    width: 100%;
+     box-sizing: border-box;
+    border: 2px solid #b59aa3;
+    border-radius: 5px;
+    background-color: #fcf7f8;
+    font-size: 14px;
+    padding: 5px;
+}
+
+option {
+    color: #5b6678;
+}
+
+.checkin {
+    display: flex;
+    justify-content: center;
+    align-items: center;;    
+    color: #1f2937;
+    font-size: 14px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+textarea {
+   width: 100%; 
+   box-sizing: border-box;
+   padding: 20px;
+    border: 2px solid #b59aa3;
+    background-color: #fcf7f8;
+}
+
+button {
+    background-color: #7a1f3d;
+    color: #ffffff;
+    border: none;
+    width: 220px;
+    padding: 12px 24px;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+
+footer {
+   background-color: #7a1f3d;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 10px;   
+}
+
+footer p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #ffffff;
+}
